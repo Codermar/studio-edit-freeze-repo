@@ -6,7 +6,7 @@ export default defineNuxtConfig({
   studio: {
     repository: {
       provider: 'github',
-      owner: 'your-github-user',
+      owner: 'Codermar',
       repo: 'studio-edit-freeze-repo',
       branch: 'main'
     }
