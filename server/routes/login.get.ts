@@ -10,5 +10,5 @@ export default defineEventHandler(async (event) => {
     email: 'repro@example.com'
   })
 
-  return sendRedirect(event, String(getQuery(event).redirect || '/freeze'))
+  return sendRedirect(event, String(getQuery(event).redirect || '/test'))
 })

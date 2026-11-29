@@ -15,8 +15,8 @@ no auth code. Pages use only `div` and `u-button`.
 
 ## Pages
 
-- `/freeze`: two sibling `div`s, a row of two `u-button`s and long text in the first, a nested `div` in the second. **Freezes** in
-  the editor where it was first seen.
+- `/test`: two sibling `div`s, a row of two `u-button`s and long text in the first, a nested `div` in the second. Froze on the original site, but does **not** freeze here yet (dev and production preview) in
+  Studio's editor.
 - `/works-plain-column`: the same page with plain text in the second `div`. Edits normally.
 - `/works-minimal`: one `u-button` in a `div`, a `div` in its sibling. Edits normally.
 
@@ -28,11 +28,11 @@ pnpm dev                 # http://localhost:3000
 ```
 
 In `nuxt dev` Studio activates on its own with a fake "Dev" user (see `runtime/utils/activation.js` in `nuxt-studio`): no login and
-no `/_studio` visit. Open `http://localhost:3000/freeze`, open Studio's editor on that page, and edit the first paragraph.
+no `/_studio` visit. Open `http://localhost:3000/test`, open Studio's editor on that page, and edit the first paragraph.
 Compare with `/works-plain-column`.
 
-Pages with the original site's custom wrapper components (`app/components/content/`), in case `/freeze` does not freeze:
-`/freeze-with-components` (a plain `div` in the second column) and `/freeze-with-skills` (an avatar and a skills block with
+Pages with the original site's custom wrapper components (`app/components/content/`), in case `/test` does not freeze:
+`/test-with-components` (a plain `div` in the second column) and `/test-with-skills` (an avatar and a skills block with
 Markdown lists in the second column).
 
 ### Production build

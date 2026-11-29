@@ -7,7 +7,7 @@ const { data: page } = await useAsyncData(`page-${locale.value}-${route.path}`, 
 
 const links = [
   // { label: 'Home', icon: 'i-lucide-house', to: '/' },
-  { label: 'Freeze', icon: 'i-lucide-snowflake', to: '/freeze' }
+  { label: 'Test', icon: 'i-lucide-flask-conical', to: '/test' }
 ]
 </script>
 

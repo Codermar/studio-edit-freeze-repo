@@ -29,7 +29,7 @@ Each page was opened in Studio and its first paragraph edited. "Freeze" is the e
 | column 1 as in the second row, column 2 holding a `u-avatar` | freeze |
 | same, column 2 holding a skills block with a Markdown list | freeze |
 | same, column 2 holding a plain `div` with text | freeze |
-| the same with the two custom column components replaced by plain `div`s (`/freeze` here) | freeze |
+| the same with the two custom column components replaced by plain `div`s (`/test` here) | freeze |
 | the production page layout (buttons in column 1; avatar and a paragraphs-only block in column 2) | freeze locally, edits fine on the deployed site |
 
 ## Ruled Out On Their Own
@@ -50,10 +50,10 @@ component in a sibling container, but the smallest passing pages are close to th
 
 ## Open Questions
 
-1. Does `/freeze` freeze in plain `nuxt dev`? If yes, no auth is needed and the repro is complete.
+1. Does `/test` freeze in plain `nuxt dev`? If yes, no auth is needed and the repro is complete.
 2. If not, does it freeze in a production build with a signed-in session? That needs a Studio auth provider and a public GitHub
    repo, or a throwaway server route that seals a session with `studio.auth.sessionSecret`.
-3. Which part of `/freeze` is the trigger: the `u-button` props, the long text, or the sibling container? Change one thing at a
+3. Which part of `/test` is the trigger: the `u-button` props, the long text, or the sibling container? Change one thing at a
    time and open the page in Studio between changes.
 4. Which editor update re-enters Vue reactivity: a node view whose props change on every render, a markdown round trip that
    rewrites the document, or a watcher that sets the document again? Logging transactions per second by node type would show it.

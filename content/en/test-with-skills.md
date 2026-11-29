@@ -1,5 +1,5 @@
 ---
-title: Freeze, Custom Wrapper Components
+title: Test, Skills Section With Lists
 ---
 
 ::two-columns
@@ -46,8 +46,25 @@ title: Freeze, Custom Wrapper Components
   :::
 
   :::column{gap="lg"}
-    ::::div
-    demo text
+    ::::u-avatar
+    ---
+    alt: Example
+    src: https://i.pravatar.cc/112
+    class: size-28
+    ---
+    ::::
+
+    ::::skills-section{title="Skills"}
+      :::::skill-item{title="Software"}
+      - One
+      - Two
+      - Three
+      :::::
+
+      :::::skill-item{title="Languages"}
+      - English
+      - Spanish
+      :::::
     ::::
   :::
 ::
