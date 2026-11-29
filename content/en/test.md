@@ -1,5 +1,9 @@
 ---
 title: Test
+description: A page that edits in the Studio editor.
+layout: landing
+nav:
+  primary: about
 ---
 
 ::div
@@ -34,7 +38,7 @@ title: Test
 
   *An italic line*
 
-  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. some
+  Lorem ipsum dolor sit amet, asdfaconsectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. some
 
   Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat, duis aute irure dolor.
 
