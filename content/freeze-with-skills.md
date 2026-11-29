@@ -1,5 +1,5 @@
 ---
-title: Freeze, skills section with lists
+title: Freeze, Skills Section With Lists
 ---
 
 ::two-columns

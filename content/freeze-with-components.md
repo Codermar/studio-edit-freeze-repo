@@ -1,5 +1,5 @@
 ---
-title: Freeze, custom wrapper components
+title: Freeze, Custom Wrapper Components
 ---
 
 ::two-columns

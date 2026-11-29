@@ -1,5 +1,5 @@
 ---
-title: Works, minimal
+title: Works, Minimal
 ---
 
 ::div

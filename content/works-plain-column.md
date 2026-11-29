@@ -1,5 +1,5 @@
 ---
-title: Works, plain text in column 2
+title: Works, Plain Text in Column 2
 ---
 
 ::div
