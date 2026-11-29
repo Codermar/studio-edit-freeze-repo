@@ -27,17 +27,24 @@ pnpm install
 pnpm dev                 # http://localhost:3000
 ```
 
-1. Open `http://localhost:3000/_studio?redirect=/freeze` (or the Studio entry the module shows in dev).
-2. Edit the first paragraph of `/freeze`. Compare with `/works-plain-column`.
+In `nuxt dev` Studio activates on its own with a fake "Dev" user (see `runtime/utils/activation.js` in `nuxt-studio`): no login and
+no `/_studio` visit. Open `http://localhost:3000/freeze`, open Studio's editor on that page, and edit the first paragraph.
+Compare with `/works-plain-column`.
 
-Production build (where it was first seen; dev mode may use another Studio host and might not freeze):
+Pages with the original site's custom wrapper components (`app/components/content/`), in case `/freeze` does not freeze:
+`/freeze-with-components` (a plain `div` in the second column) and `/freeze-with-skills` (an avatar and a skills block with
+Markdown lists in the second column).
+
+### Production build
 
 ```sh
 pnpm preview:run         # nuxt build && nuxt preview
 ```
 
-`preview:build` only builds, `preview` only serves. Production Studio needs a signed-in session, so a deployed test also needs
-`studio.repository` (see `nuxt.config.ts`, currently placeholders) and a Studio auth provider; that part is not set up here.
+`/_studio` only works in a production build, and it answers **404 "No authentication provider found"** until a provider is
+configured (for example `NUXT_STUDIO_AUTH_GITHUB_CLIENT_ID` and `NUXT_STUDIO_AUTH_GITHUB_CLIENT_SECRET`, a
+`studio.auth.sessionSecret`, a git token, and a real `studio.repository` in `nuxt.config.ts`; currently placeholders). So in
+`pnpm preview` Studio does not appear without auth. Use `pnpm dev` unless dev mode does not freeze.
 
 ## Notes
 

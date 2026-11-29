@@ -3,11 +3,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "nuxt dev",
+    "dev": "nuxt dev --port 7577",
     "build": "nuxt build",
-    "preview": "nuxt preview",
-    "preview:build": "nuxt build",
-    "preview:run": "nuxt build && nuxt preview",
+    "preview": "nuxt preview --port 7579",
+    "preview:build": "nuxt build && nuxt preview",
     "postinstall": "nuxt prepare"
   },
   "dependencies": {
