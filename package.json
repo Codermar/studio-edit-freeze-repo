@@ -12,6 +12,7 @@
   "dependencies": {
     "@nuxt/content": "3.17.0",
     "@nuxt/ui": "4.13.1",
+    "@nuxtjs/i18n": "^10.7.0",
     "better-sqlite3": "12.11.1",
     "nuxt": "4.7.0",
     "nuxt-studio": "1.8.2",

@@ -1,7 +1,8 @@
 <script setup lang="ts">
 const route = useRoute()
-const { data: page } = await useAsyncData(`page-${route.path}`, () =>
-  queryCollection('content').path(route.path).first()
+const { locale } = useI18n()
+const { data: page } = await useAsyncData(`page-${locale.value}-${route.path}`, () =>
+  (locale.value === 'es' ? queryCollection('content_es') : queryCollection('content_en')).path(route.path).first()
 )
 
 const links = [
